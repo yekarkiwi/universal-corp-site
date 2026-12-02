@@ -1,0 +1,23 @@
+SITE UNIVERSAL CORP ENGINEERING – MISE EN LIGNE
+================================================
+
+Contenu du dossier :
+- index.html  : la page du site
+- images/     : toutes les photos et logos (ne pas renommer)
+
+METTRE EN LIGNE (gratuit) – Netlify
+1. Aller sur https://app.netlify.com/drop (créer un compte gratuit).
+2. Glisser-déposer le dossier « site-web » entier dans la page.
+3. Le site est en ligne en quelques secondes (adresse provisoire en .netlify.app).
+4. Pour votre propre nom de domaine : Site configuration > Domain management > Add a domain.
+
+AUTRE HÉBERGEUR (Hostinger, OVH, etc.)
+- Déposer index.html et le dossier images/ dans le dossier « public_html » (ou « www ») via le gestionnaire de fichiers.
+
+FORMULAIRE DE CONTACT
+- Les demandes sont envoyées à contact@universal-corp-drc.com (service FormSubmit).
+- Au premier envoi, FormSubmit envoie un e-mail de confirmation à cette adresse : cliquer sur le lien pour activer le formulaire.
+- L'alias contact@ doit exister dans Microsoft 365 avant le premier envoi.
+
+METTRE À JOUR LE SITE SUR NETLIFY
+- Dans le projet, onglet Deploys : glisser le dossier « site-web » mis à jour.
