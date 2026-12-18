@@ -2,7 +2,9 @@ SITE UNIVERSAL CORP ENGINEERING – MISE EN LIGNE
 ================================================
 
 Contenu du dossier :
-- index.html  : la page du site
+- index.html  : la page du site (français)
+- en/index.html : la version anglaise (mêmes photos, dossier images/)
+- sitemap.xml et robots.txt : pour Google (référencement)
 - images/     : toutes les photos et logos (ne pas renommer)
 
 METTRE EN LIGNE (gratuit) – Netlify
@@ -21,3 +23,6 @@ FORMULAIRE DE CONTACT
 
 METTRE À JOUR LE SITE SUR NETLIFY
 - Dans le projet, onglet Deploys : glisser le dossier « site-web » mis à jour.
+
+MODIFIER UN TEXTE
+- Toute modification du texte français doit aussi être faite dans en/index.html pour garder les deux langues identiques.
